@@ -144,7 +144,7 @@
 
 ### Document and Page after editing 
 
-![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/edita.JPG)
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/Courses_Page.png)
 
 ![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/edita1.JPG)
 
