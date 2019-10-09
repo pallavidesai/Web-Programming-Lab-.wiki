@@ -159,7 +159,7 @@
 
 ### Before deleting documents in mongo and page
 
-![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/deleteb1.JPG)
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/Courses_Page0.png)
 
 ![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/delete.JPG)
 
