@@ -13,5 +13,6 @@ Create a Student portal web application which will render below details in diffe
 * Courses(Include all the courses enrolled)
 * Books(Can link to UMKC bookstore)
 * Calendar 
-* Create three follow students as shown in the image (Optional)Create individual pages for subcategories (e.g. All Design, Web Design, WordPress, CSSetc.)
+* Create three follow students as shown in the image (Optional)
+* Create individual pages for subcategories (e.g. All Design, Web Design, WordPress, CSSetc.)
 * Use as many widgets as possible
