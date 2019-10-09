@@ -78,7 +78,20 @@
 
 ### Approach
 
+* Home page has a  list of courses and course details
+* There is side menu to redirect to courses
+* Created web page using HTML, CSS, and bootstrap  
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/homec1.JPG)
+
+* http get is called to Mlab and courses details of user is fetched 
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/home1.JPG)
+* Using tile of html, data fetched is displayed 
+
 ### Output
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/home.JPG)
 
 ## View Profile
 
