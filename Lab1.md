@@ -8,7 +8,7 @@
 
 # Student Portal
 
-## Demo of student Portal
+## Demo of Student Portal
 
 [https://www.youtube.com/watch?v=dpG7OG1Ef7Y](https://www.youtube.com/watch?v=dpG7OG1Ef7Y)
 
