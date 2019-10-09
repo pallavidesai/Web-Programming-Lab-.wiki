@@ -124,7 +124,25 @@
 
 ### Approach
 
+* After adding courses the user has the option to edit courses
+* Array of courses is maintained for each document of the user
+* When course is edited, user course array is updated 
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/editc.JPG)
+
 ### Output
+
+### Document and Page before editing 
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/edit.JPG)
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/edit1.JPG)
+
+### Document and Page after editing 
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/edita.JPG)
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/edita1.JPG)
 
 ## Bookstore
 
