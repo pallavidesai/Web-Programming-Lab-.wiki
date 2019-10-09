@@ -144,11 +144,26 @@
 
 ![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/edita1.JPG)
 
-## Bookstore
+## Delete course
 
 ### Approach
 
+* Courses once added can be deleted 
+* RemoveOne from Mlab will be called and that element from courses array will be removed 
+
 ### Output
+
+### Before deleting documents in mongo and page
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/deleteb1.JPG)
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/delete.JPG)
+
+### After deleting documents in mongo and page
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/deletea.JPG)
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/deletea1.JPG)
 
 ## Calendar
 
