@@ -16,3 +16,11 @@ Create a Student portal web application which will render below details in diffe
 * Create three follow students as shown in the image (Optional)
 * Create individual pages for subcategories (e.g. All Design, Web Design, WordPress, CSSetc.)
 * Use as many widgets as possible
+
+## Login Page
+## Register Page
+## Home Page
+## View Profile
+## Edit Courses
+## Bookstore
+## Calendar
