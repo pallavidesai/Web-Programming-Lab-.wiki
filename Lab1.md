@@ -1,10 +1,10 @@
 # Web-Mobile Programming Lab1
 
 ## Submitted by 
-### Name - Pallavi Desai
-### Id- 11
-### Name - Harish Tata
-### Id- 35
+
+### Name - Pallavi Desai | Id- 11
+
+### Name - Harish Tata | Id- 35
 
 # Student Portal
 
@@ -38,6 +38,7 @@
 ![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/clogin1.JPG)
 
 * On click of the login button, credentials are compared with input and credentials from Mlab 
+* User will be redirected to Adding the login page
 
 ![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/clogin.JPG)
 
@@ -49,12 +50,29 @@
 
 ![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/login.JPG)
 
-
 ## Register Component
 
 ### Approach
 
+* Created Register UI using HTML, CSS, and Bootstrap using form elements
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/cregister.JPG)
+
+* On click of register button we will post user details to Mlab
+* User will be redirected to Adding the courses page
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/cregister1.JPG)
+
 ### Output
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/register.JPG)
+
+### Validation
+
+* If user mail ID already exits error message is displayed. 
+* If any of the fields are left empty user is notified
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/registerv.JPG)
 
 ## Home Page
 
