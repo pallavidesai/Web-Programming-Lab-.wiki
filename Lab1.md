@@ -95,7 +95,7 @@
 
 ### Output
 
-![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/home.JPG)
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/Courses_Page.png)
 
 ## View Profile and Edit Profile
 
@@ -110,7 +110,7 @@
 
 ### Output
 
-![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/profileb.JPG)
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Docs/Profile_Page.png)
 
 * Mlab data before the profile update
 
