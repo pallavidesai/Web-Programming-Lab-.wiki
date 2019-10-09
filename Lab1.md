@@ -17,6 +17,8 @@ Create a Student portal web application which will render below details in diffe
 * Create individual pages for subcategories (e.g. All Design, Web Design, WordPress, CSSetc.)
 * Use as many widgets as possible
 
+## Approach:
+
 ## Login Page
 ## Register Page
 ## Home Page
