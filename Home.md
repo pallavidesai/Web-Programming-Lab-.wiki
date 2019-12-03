@@ -34,16 +34,28 @@
 * We have 3 different tabs. One for messaging, one for calls and other for contacts 
 * Using fragments we have made 3 tabs and added them to one activity using setTabGravity
 
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/tabs.JPG)
 
+### Design of tbas done in XML
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/tabsxml.JPG)
+
+### Output of tabs with contacts, calls, and chats
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/chatlist.jpeg)
 
 * Validation is done in the registration. This is handled by Firebase that we have attached 
 
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/signup.jpeg)
 
-* Implemented broadcast and unicast message exchanges
+### Implemented broadcast and unicast message exchanges
+
 * We have used firebase to implement chat functionality 
 * Since have already created firebase console we will use it and then create a new database, which will be used to chat 
 * We will enable authentication in firebase database
 * Using FriendlyMessage  library we will be able to exchange chat messages 
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/chat.jpeg)
 
 
 
