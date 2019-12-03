@@ -14,13 +14,21 @@
 
 ## Approach 
 
-* The first screen welcomes the user and offers a choice of registration 
+* The first screen welcomes the user and offers a choice of registration
 
-* Sign-in has both basic login and social media login. Sign in page is handled by LoginActivity. Login is done using Firebase. In firebase project is created and that is linked with our android studio project. Credential validation is done by firebase. Using firebaseAuthWithGoogle() function we can login and validate and start the intent.
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/welcome.jpeg) 
 
+* Sign-in has both basic login and social media login. Sign in page is handled by LoginActivity. Login is done using Firebase. In firebase project is created and that is linked with our android studio project. Credential validation is done by firebase. Using firebaseAuthWithGoogle() function we can log in and validate and start the intent.
 
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/login.JPG)
 
+### Design of login page done in XML
 
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/loginxml.JPG)
+
+### Output of Login Page 
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/login.jpeg)
 
 * A second screen presents a platform to exchange messages and provides space to redirect to calls, user profiles, contacts with different screens. 
 * We have 3 different tabs. One for messaging, one for calls and other for contacts 
