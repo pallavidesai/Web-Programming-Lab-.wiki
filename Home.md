@@ -1,1 +1,81 @@
-Welcome to the Web-Programming-Lab- wiki!
+# Mobile Programming Lab 2
+
+### Submitted by: Pallavi Desai 
+###                Harish Tata
+
+## Objective
+
+### Created a messaging app having the following features:
+
+* Service: Uses at three hardware features Microphone, Media and Camera
+* Storage: Uses firebase
+* Layout: Uses a lot of Linear Layout
+* UI/UX Design: The app has good UI/UX
+
+## Approach 
+
+* The first screen welcomes the user and offers a choice of registration 
+
+* Sign-in has both basic login and social media login. Sign in page is handled by LoginActivity. Login is done using Firebase. In firebase project is created and that is linked with our android studio project. Credential validation is done by firebase. Using firebaseAuthWithGoogle() function we can login and validate and start the intent.
+
+
+
+
+
+* A second screen presents a platform to exchange messages and provides space to redirect to calls, user profiles, contacts with different screens. 
+* We have 3 different tabs. One for messaging, one for calls and other for contacts 
+* Using fragments we have made 3 tabs and added them to one activity using setTabGravity
+
+
+
+* Validation is done in the registration. This is handled by Firebase that we have attached 
+
+
+* Implemented broadcast and unicast message exchanges
+* We have used firebase to implement chat functionality 
+* Since have already created firebase console we will use it and then create a new database, which will be used to chat 
+* We will enable authentication in firebase database
+* Using FriendlyMessage  library we will be able to exchange chat messages 
+
+
+
+* The individual chat window implements exchange messages, audio file transfer, emoji's and microphone to exchanges messages by converting audio to text
+* Our class implements TextToSpeech.OnInitListener which has functions like startVoiceInput() which will be used record messages and are converted to text 
+
+
+
+* Contacts is imported from phone book contacts
+* in android.xml read permission has to be enabled and then we are allowed to import contacts 
+* Using Cursor we iterated and imported contacts which are stored in the adapter 
+* We then set that adapter in listview
+
+
+
+
+
+
+* Calls screen shows the calls that user made with the app
+* Calls which are done using this application are shown in listview 
+* Using Cursor we iterated and got all calls that made from this app and are stored in the adapter 
+* We then set that adapter in listview
+
+
+
+* Profile settings have options to edit name, contact, and avatar
+* Using getLastSignedInAccount() of GoogleSignIn we can get details of user like name, picture and basic details
+* These are displayed in the profile page
+* User can edit them and save the details 
+
+
+* Implements the notifications
+* We have implemented notification push using firebase 
+* When there is new message push notification will be shown 
+
+## Input/Output
+
+## Conclusion 
+
+## References
+
+
+
