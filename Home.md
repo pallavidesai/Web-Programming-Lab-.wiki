@@ -7,12 +7,9 @@
 
 ### Created a messaging app having the following features:
 
-* Service: Uses at three hardware features Microphone, Media and Camera
-* Storage: Uses firebase
-* Layout: Uses a lot of Linear Layout
-* UI/UX Design: The app has good UI/UX
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/objective.JPG)
 
-## Approach 
+## Approach and Output
 
 * The first screen welcomes the user and offers a choice of registration
 
@@ -117,10 +114,5 @@
 
 ## References
 
-* https://codelabs.developers.google.com/codelabs/firebase-android/#0
-* https://firebase.google.com/docs/auth/android/google-signin
-* https://developer.android.com/guide/navigation/navigation-swipe-view
-* http://www.tutorialsface.com/2017/09/profile-activity-layout-android-sample-example-tutorial/
-* https://firebase.google.com/docs/cloud-messaging
-* https://developer.android.com/guide/topics/connectivity/telecom/selfManaged
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/refrences.JPG)
 
