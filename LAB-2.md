@@ -1,7 +1,6 @@
 # Mobile Programming Lab 2
 
-### Submitted by: Pallavi Desai 
-###                Harish Tata
+### Submitted by: Pallavi Desai, Harish Tata
 
 ## Objective
 
