@@ -18,7 +18,11 @@
 
 ![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/welcome.jpeg) 
 
-* Sign-in has both basic login and social media login. Sign in page is handled by LoginActivity. Login is done using Firebase. In firebase project is created and that is linked with our android studio project. Credential validation is done by firebase. Using firebaseAuthWithGoogle() function we can log in and validate and start the intent.
+* Sign-in has both basic login and social media login. Sign in page is handled by LoginActivity. 
+* Login is done using Firebase. 
+* In firebase project is created and that is linked with our android studio project. 
+* Credential validation is done by firebase. 
+* Using firebaseAuthWithGoogle() function we can log in and validate and start the intent.
 
 ![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/login.JPG)
 
@@ -103,11 +107,20 @@
 * We have implemented notification push using firebase 
 * When there is new message push notification will be shown 
 
-## Input/Output
-
 ## Conclusion 
+
+* We have developed a messaging app that lets user exchange messages individually and in group
+* User can place call and view contact 
+* User can use voice to the text conversion feature 
+* It is authorizing the user and hence is secure to use 
+* User gets a notification when they receive email 
 
 ## References
 
-
+* https://codelabs.developers.google.com/codelabs/firebase-android/#0
+* https://firebase.google.com/docs/auth/android/google-signin
+* https://developer.android.com/guide/navigation/navigation-swipe-view
+* http://www.tutorialsface.com/2017/09/profile-activity-layout-android-sample-example-tutorial/
+* https://firebase.google.com/docs/cloud-messaging
+* https://developer.android.com/guide/topics/connectivity/telecom/selfManaged
 
