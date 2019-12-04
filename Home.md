@@ -57,35 +57,47 @@
 
 ![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/chat.jpeg)
 
-
-
 * The individual chat window implements exchange messages, audio file transfer, emoji's and microphone to exchanges messages by converting audio to text
 * Our class implements TextToSpeech.OnInitListener which has functions like startVoiceInput() which will be used record messages and are converted to text 
 
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/voice.JPG)
 
+### Output of converting audio to text
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/voice.jpeg)
 
 * Contacts is imported from phone book contacts
 * in android.xml read permission has to be enabled and then we are allowed to import contacts 
 * Using Cursor we iterated and imported contacts which are stored in the adapter 
 * We then set that adapter in listview
 
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/contact.JPG)
 
+### The output of Contact Tab
 
-
-
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/contact.jpeg)
 
 * Calls screen shows the calls that user made with the app
 * Calls which are done using this application are shown in listview 
 * Using Cursor we iterated and got all calls that made from this app and are stored in the adapter 
 * We then set that adapter in listview
 
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/calls.JPG)
 
+### Output of calls tab
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/calls.jpeg)
 
 * Profile settings have options to edit name, contact, and avatar
 * Using getLastSignedInAccount() of GoogleSignIn we can get details of user like name, picture and basic details
 * These are displayed in the profile page
 * User can edit them and save the details 
 
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/profile.JPG)
+
+### Output of the contact tab
+
+![](https://github.com/pallavidesai/Web-Programming-Lab-/blob/master/Lab2/docs/contact.jpeg)
 
 * Implements the notifications
 * We have implemented notification push using firebase 
