@@ -21,9 +21,9 @@
 
 ### Sign in screen
 
-* Sign-in has both basic login and social media login. Sign in page is handled by LoginActivity. 
+* Sign-in has basic and social media login. Sign in page is handled by LoginActivity. 
 * Login is done using Firebase. 
-* In firebase project is created and that is linked with our android studio project. 
+* In firebase, a project is created and that is linked with our android studio project. 
 * Credential validation is done by firebase. 
 * Using firebaseAuthWithGoogle() function we can log in and validate and start the intent.
 
@@ -39,7 +39,7 @@
 
 ### Tabs that contains chats, contacts and calls
 
-* A second screen presents a platform to exchange messages and provides space to redirect to calls, user profiles, contacts with different screens. 
+* A second screen presents a platform to exchange messages and provides space to redirect to calls, chat, contacts with different screens. 
 * We have 3 different tabs. One for messaging, one for calls and other for contacts 
 * Using fragments we have made 3 tabs and added them to one activity using setTabGravity
 
